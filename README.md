@@ -23,3 +23,13 @@ Run the programm.
 ```
 python3 main.py
 ```
+## Tested with Python 3.12, 3.14 is problematic
+For explicit use of python 3.12 
+- I use brew
+- create a venv
+- check version
+```
+brew install python@3.12
+python3.12 -m venv .venv
+python --version
+
